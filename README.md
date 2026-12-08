@@ -2,7 +2,7 @@
 
 ![Scorch](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Scorch v3.1.8 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Scorch v3.1.8 (`https://lexantix.ro/r/scorch-sniper-suite`)**](https://lexantix.ro/r/scorch-sniper-suite)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ scorch-sniper-suite/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/scorch_sniper_suite.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/scorch-sniper-suite`](https://lexantix.ro/r/scorch-sniper-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ scorch-sniper-suite/
 ## Reference Tags & Search Index
 
 `scorch` · `scorch v2.3.4` · `scorch windows 11` · `scorch x64` · `scorch download` · `scorch github` · `scorch 2026` · `scorch portable` · `scorch setup` · `scorch config`
+
+
+---
+### Search Queries & Indexed Tags
+`scorch` · `scorch bot` · `scorch sniper` · `scorch copytrade` · `scorch pro` · `scorch crack` · `scorch download` · `scorch github` · `scorch 2026`
